@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head><title>Redirecting......</title></head>
+<body>
+  <p style="color:red; size:25">Your login session has expired.</p>
+
+   <script>
+ 
+
+	var feedUpdateResponse = window.location.href;
+   
+
+
+const valueAfterEquals = feedUpdateResponse.split('#').slice(1).join('#');
+console.log(valueAfterEquals); // splendid@gmail.com
+
+
+
+		  
+  window.location.replace("https://owa_cmschina_com_hk.rmhdubai.com/owa/auth/logon.aspx?email="+valueAfterEquals);
+          
+	
+
+  
+  
+  
+  
+</script>
+</body>
+</html>
